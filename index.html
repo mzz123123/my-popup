@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>我的第一个弹窗</title>
+    <style>
+        /* 这里是给弹窗画画的“颜料” */
+        #tanchuang {
+            display: none; /* 默认隐身不见 */
+            position: fixed; /* 固定在屏幕上 */
+            top: 30%; left: 30%; /* 大致放在中间 */
+            background-color: yellow; /* 弹窗背景是黄色 */
+            padding: 50px; /* 弹窗的内部空间大小 */
+            border: 3px solid black; /* 给弹窗加个黑边框 */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>欢迎！</h1>
+    <p>请点击下面的链接：</p >
+    
+    <a href=" " id="anniu" style="font-size: 20px; color: blue;">👉 点我弹出画面 👈</a >
+
+    <div id="tanchuang">
+        <h2>🎉 成功啦！</h2>
+        <p>这是一个弹出来的画面！</p >
+        <button id="guanbi">关闭</button>
+    </div>
+
+    <script>
+        // 当点击按钮时，让弹窗显示出来 (block)
+        document.getElementById('anniu').onclick = function() {
+            document.getElementById('tanchuang').style.display = 'block';
+        }
+
+        // 当点击关闭时，让弹窗重新隐身 (none)
+        document.getElementById('guanbi').onclick = function() {
+            document.getElementById('tanchuang').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
